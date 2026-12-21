@@ -1451,9 +1451,9 @@ async function generateBoardCanvas(includeDesc = true) {
         }
 
         if (attachImg) {
-            const attachW = cellW * 0.35;
-            const attachH = cellH * 0.35;
-            const attachX = cellX + (cellW * 0.02);
+            const attachW = cellW * 0.52;
+            const attachH = cellH * 0.52;
+            const attachX = cellX - (cellW * 0.06);
             const attachY = cellY + (cellH * 0.02);
             const imgAspect = attachImg.naturalWidth / attachImg.naturalHeight;
             const boxAspect = attachW / attachH;
